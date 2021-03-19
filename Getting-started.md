@@ -6,7 +6,7 @@ To be able to use the library you'll need a fully featured `Java` compiler of ve
 
 ## Importing the library
 Follow these simple steps to use the libary:
-- download the latest release 
+- download the latest release [here](https://github.com/bitbitedev/OpenNetLib/releases)
 - unzip it
 - add the contained jar to your classpath
 - drink some coffee (if you like it)
