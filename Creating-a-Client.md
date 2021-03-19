@@ -1,0 +1,28 @@
+This time we will look at how to create a client.
+
+The code:
+```Java
+package dev.bitbite.networking.example;
+
+import dev.bitbite.networking.Client;
+
+public class ExampleClient extends Client {
+
+	public ExampleClient(String host, int port) {
+		super(host, port);
+	}
+
+	@Override
+	protected void processReceivedData(String data) {
+		System.out.println(data);
+	}
+
+}
+
+```
+
+Same as the Server-side. Pretty easy right? Again, when instatiated the client will connect to the specified host and port. Whenever data from the server is received it is passed to `processReceivedData(String)` with the String being the data from the server. Here it just gets output to console. 
+
+To start the client instantiate it using `ExampleClient client = new ExampleClient("localhost", 1337);` and start the connection process using `client.connect();`. Now it will try to connect to the server on your localhost on port 1337. If you followed the guide on [How to create a Server](https://github.com/bitbitedev/OpenNetLib/wiki/Creating-a-Server) and started it the client will connect to that server. If you would send data to the client using `client.send(data);` this data would be sent to the server which will output it to console and send it back to the client which will output it aswell. 
+
+So far, so easy, right?
