@@ -15,9 +15,10 @@ public class ExampleServer extends Server{
 	}
 
 	@Override
-	protected void processReceivedData(String clientAddress, String data) {
+	protected void processReceivedData(String clientAddress, byte[] raw) {
+		String data = new String(raw);
 		System.out.println(clientAddress + ": " + data);
-		send(clientAddress, data);
+		send(clientAddress, data.getBytes());
 	}
 
 }
