@@ -13,7 +13,8 @@ public class ExampleClient extends Client {
 	}
 
 	@Override
-	protected void processReceivedData(String data) {
+	protected void processReceivedData(byte[] raw) {
+		String data = new String(raw);
 		System.out.println(data);
 	}
 
