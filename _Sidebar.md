@@ -1,6 +1,5 @@
 # Overview
 - [Home](https://github.com/bitbitedev/OpenNetLib/wiki)
-# How to use
 - [Getting started](https://github.com/bitbitedev/OpenNetLib/wiki/Getting-started)
 
 # The client
