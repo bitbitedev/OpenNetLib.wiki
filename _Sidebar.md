@@ -12,3 +12,4 @@
 
 # Additional Info
 - [Error Handling](https://github.com/bitbitedev/OpenNetLib/wiki/Error-handling)
+- [Message Handling](https://github.com/bitbitedev/OpenNetLib/wiki/Message-handling)
