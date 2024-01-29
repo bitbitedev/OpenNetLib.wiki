@@ -9,3 +9,6 @@
 
 # The server
 - [How to create a Server](https://github.com/bitbitedev/OpenNetLib/wiki/Creating-a-Server)
+
+# Additional Info
+- [Error Handling](https://github.com/bitbitedev/OpenNetLib/wiki/Error-handling)
